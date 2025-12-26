@@ -1,0 +1,8 @@
+{
+  "name": "Clueso Clone - AI Product Documentation",
+  "description": "An  documentation platform that transforms screen captures and videos into interactive step-by-step guides and documentation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
